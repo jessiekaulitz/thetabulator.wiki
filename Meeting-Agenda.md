@@ -25,7 +25,7 @@ This page contains a history of meeting agendas for our team meetings
 * Create a GitHub for the project
 * Create a google doc for Vision Document/Meeting Agendas & Minutes
 
-# __________________________________________________________
+# _____________________________________
 
 **Date:** 01/04/2019
 
@@ -54,7 +54,30 @@ This page contains a history of meeting agendas for our team meetings
 * Update the convenor of the chosen solution
 
 
-# __________________________________________________________
+# _____________________________________
+
+**Date:** 05/04/2019
 
 
-# __________________________________________________________
+**Time:** 8:30am - 10:30am
+
+
+**Location:** Swinburne University AMDC401
+
+
+**Information Updates/Reminders**
+* Mid semester break runs during week 7 from April 18th till April 25th
+
+
+**Decisions Needed**
+* Expand on chosen idea for project
+* Decide on the what the interface will look like
+* Figure out a name for the software
+
+
+**General Items**
+* Begin working on prototypes for the program
+* Build the base for the program
+
+
+# _____________________________________
