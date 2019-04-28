@@ -2,12 +2,9 @@ This page contains a history of the meeting minutes recorded in our team meeting
 
 **Date:** 27/03/2019
 
-
 **Time:** 12:30pm - 2:30pm
 
-
 **Location:** Swinburne University AMDC402
-
 
 **Attendees:**
 * Natalie Sholakis
