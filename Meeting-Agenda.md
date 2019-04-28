@@ -11,8 +11,7 @@ This page contains a history of meeting agendas for our team meetings
 
 
 **Information Updates/Reminders**
-
-Nothing this week :)
+* Nothing this week :)
 
 
 **Decisions Needed**
@@ -22,9 +21,9 @@ Nothing this week :)
 
 
 **General Items**
-Email convener about group formation
-Create a GitHub for the project
-Create a google doc for Vision Document/Meeting Agendas & Minutes
+* Email convener about group formation
+* Create a GitHub for the project
+* Create a google doc for Vision Document/Meeting Agendas & Minutes
 
 
 
