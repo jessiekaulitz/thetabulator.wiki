@@ -95,9 +95,36 @@ This page contains a history of the meeting minutes recorded in our team meeting
   * Technical
 * Nat will write key dates
 
-
 # _____________________________________
 
+**Date:** 16/04/2019
+
+**Time:** 8:53am - 9:58am
+
+**Location:** Swinburne University AMDC401
+
+**Attendees:**
+* Natalie Sholakis
+* John Seymour
+* Jessie Su
+* Ryan Thornton
+
+**Decisions:**
+* Who will upload the Vision document, meeting minutes and meeting agenda to the GitHub
+* Who will upload the project design to the wiki
+* Who will create UML’s for the project
+* What will the program be called
+
+**Actions:**
+* Ryan and Jessie will upload the vision document to the github wiki
+* Ryan will upload the meeting minutes and agenda to the github on a wiki page each
+* The program will be called ‘The Tabulator’
+* Jessie will create a project design and upload it to the wiki
+* John and Natalie will create the UML diagram
+* Jessie will create the github and add all team members to it
+* Iteration 1 will be carried out by team members to be completed by the 1st of May
+
+**Next Meeting:** Wednesday May 1st 2019, 1:00pm - 2:30pm, AMDC401
 
 # _____________________________________
 
