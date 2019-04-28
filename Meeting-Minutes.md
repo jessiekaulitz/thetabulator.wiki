@@ -47,8 +47,54 @@ This page contains a history of the meeting minutes recorded in our team meeting
 
 **Next Meeting:** April 1st 10:30am
 
-
 # _____________________________________
+
+**Date:** 01/04/2019
+
+Time: 10:50am - 11:55am
+Location: Swinburne University BA407
+Attendees:
+Natalie Sholakis
+John Seymour
+Jessie Su
+Ryan Thornton
+Decisions:
+Expand on chosen idea for project
+Who is going to submit the Vision Document
+Complete Vision Board
+The architecture of the solution
+The requirements (functional and non-functional) of the solution
+Key dates for completing project
+Key risks for the solution
+Actions:
+Have Vision document completed by April 5th (Friday)
+Vision Board has been completed
+Scope/Requirements:
+Functional Requirements
+TO-DO List
+You need to be able to create a list
+There should be checkboxes to mark tasks off as complete
+You need to able to add and remove tasks from the list
+You need to able to rearrange tasks on the list
+Calendar
+Correct dates and number of days per month
+Allows user to create events/recurring events
+Allows user to colour code events
+View current day feature
+View Weeks feature
+Other Functions
+Store data on text files between software executions
+Non - Functional Requirements
+User Friendly
+Robust
+Readability
+Good response time
+Calendar and Todo list will be on the same interface
+Risks:
+Schedule
+Operational
+Technical
+Nat will write key dates
 
 
 # _____________________________________
