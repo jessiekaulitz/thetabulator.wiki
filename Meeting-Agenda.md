@@ -11,7 +11,6 @@ This page contains a history of meeting agendas for our team meetings
 
 
 **Information Updates/Reminders**
-
 Nothing this week :)
 
 
