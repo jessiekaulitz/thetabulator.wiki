@@ -19,24 +19,24 @@ This page contains a history of the meeting minutes recorded in our team meeting
 **Decisions**
 * Have a draft Vision document completed 2nd April
 * Vision document sections assigned:
-* * Ryan - Problem, Risk
-* * John - Initial architecture, Software Development Process
-* * Jessie - Executive Summary, Scope/Initial Requirements
-* * Nat - Release Plan, Assumptions
+  * Ryan - Problem, Risk
+  * John - Initial architecture, Software Development Process
+  * Jessie - Executive Summary, Scope/Initial Requirements
+  * Nat - Release Plan, Assumptions
 * Decided on a list of possible projects:
-* * Personal organiser
-* * * To-do list
-* * * Calendar
-* * * * Events
-* * * Reminders
-* * * Budget
-* * Image to pixel art converter
-* * Sport Scoring System
-* * Lunch ordering System
+  * Personal organiser
+    * To-do list
+    * Calendar
+      * Events
+    * Reminders
+    * Budget
+  * Image to pixel art converter
+  * Sport Scoring System
+  * Lunch ordering System
 * Assigned team roles:
-* * Product Owner - Jessie 
-* * Team Leader / Architect Owner - Ryan 
-* * Team members - John, Nat
+  * Product Owner - Jessie 
+  * Team Leader / Architect Owner - Ryan 
+  * Team members - John, Nat
 
 
 **Actions:**
