@@ -16,9 +16,9 @@ Nothing this week :)
 
 
 **Decisions Needed**
-*Assign team roles
-*List of possible ideas
-*Split up the vision document sections
+* Assign team roles
+* List of possible ideas
+* Split up the vision document sections
 
 
 **General Items**
