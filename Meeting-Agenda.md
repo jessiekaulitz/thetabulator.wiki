@@ -81,3 +81,23 @@ This page contains a history of meeting agendas for our team meetings
 
 
 # _____________________________________
+
+
+**Date:** 01/05/2019
+
+**Time:** 1:00pm - 2:30pm
+
+**Location:** Swinburne University AMDC401
+
+**Information Updates/Reminders**
+* We now should be into Iteration 2 of the project
+
+**Decisions Needed**
+* Various testing on current iteration
+* Deciding on any aesthetics we want to add
+
+**General Items**
+* Iteration 2
+  * Adding Basic Events (Date and Time)
+  * Adding steps to a task on the list
+* Update Trello Board
