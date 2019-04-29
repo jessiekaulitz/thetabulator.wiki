@@ -101,3 +101,4 @@ This page contains a history of meeting agendas for our team meetings
   * Adding Basic Events (Date and Time)
   * Adding steps to a task on the list
 * Update Trello Board
+* Do stand up meeting at the start of the meeting
