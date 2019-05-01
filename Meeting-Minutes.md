@@ -128,4 +128,35 @@ This page contains a history of the meeting minutes recorded in our team meeting
 
 # _____________________________________
 
+**Date:** 01/05/2019
 
+**Time:** 1:12am - 1:53pm
+
+**Location:** Swinburne University AMDC401
+
+**Attendees:**
+* Natalie Sholakis
+* John Seymour
+* Jessie Su
+* Ryan Thornton
+
+**Decisions:**
+* Any changes that need to be made to the current build
+* Who will create a testing page on the wiki
+* Creating a new Trello board for Iteration 2
+
+**Actions:**
+* Ryan will create a testing page and template for test feedback
+* Jessie will create a new Trello board for Iteration 2
+  * Add Iteration 2 tasks to Iteration backlog
+  * Add incomplete Iteration 1 tasks to iteration backlog
+* Ryan will create a github wiki page for stand up meeting information
+* Jessie will take screenshots of the Trello Board in action
+  * One at start of Iteration
+  * One at End
+* 2-3 images somewhere during
+* Ryan will email Isuru about the teams progress
+
+**Next Meeting: 1:30pm Wednesday May 8th 2019, Swinburne University**
+
+# _____________________________________
