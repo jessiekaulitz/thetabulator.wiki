@@ -15,3 +15,6 @@
 **Jessie:**
 * Added parts of vision document to wiki
 * Created project design for calendar and to do list
+
+# _______________________
+
