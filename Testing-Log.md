@@ -23,6 +23,6 @@
 
 **Feedback:**
 * Everything works as intended
-* Does the text box at the top of the screen (Untitled) have a real purpose at the moment?
+  * Adds steps to each task, Can edit task names
 
 # _______________________
