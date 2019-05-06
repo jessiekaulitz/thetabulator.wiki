@@ -102,3 +102,24 @@ This page contains a history of meeting agendas for our team meetings
   * Adding steps to a task on the list
 * Update Trello Board
 * Do stand up meeting at the start of the meeting
+
+# _____________________________________
+
+**Date:** 08/05/2019
+
+**Time:** 1:30pm - 2:30pm
+
+**Location:** Swinburne University
+
+**Information Updates/Reminders**
+* We should be beginning Iteration 3 this week
+
+**Decisions Needed**
+* Review of Iteration 2
+* Discussing any changes that may be
+
+**General Items**
+* Iteration 3
+  * Saving data when the application is turned off for the Calendar and To-Do List
+* Update Trello Board
+* Stand Up Meetings at the start of the team meeting
