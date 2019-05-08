@@ -1,20 +1,29 @@
 **Date:** 01/05/19
 
 **Natalie:**
+**What did you complete this week?**
 * Created basic version of to do list
 * Worked on UML
+**What will you complete by next week?**
+* Begin work on Iteration 2
 
 **Ryan:**
+**What did you complete this week?**
 * Added parts of vision document onto wiki
 * Added Meeting minutes and meeting agenda onto wiki
+**What will you complete by next week?**
 
 **John:**
+**What did you complete this week?**
 * Worked on UML
 * Built basic version of calendar
+**What will you complete by next week?**
 
 **Jessie:**
+**What did you complete this week?**
 * Added parts of vision document to wiki
 * Created project design for calendar and to do list
+**What will you complete by next week?**
 
 # _______________________
 
