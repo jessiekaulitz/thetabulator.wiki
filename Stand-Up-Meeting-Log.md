@@ -45,32 +45,37 @@
 ### **Natalie:**
 
 **What did you complete this week?**
-* 
+* Completed Iteration 2
+* Worked on UML
 
 **What will you complete by next week?**
-* 
+* Work on Iteration 3
 
 ### **Ryan:**
 
 **What did you complete this week?**
-* 
+* Tested Iteration 1
+* Updated all necessary sections of wiki
 
 **What will you complete by next week?**
-* 
+* Test Iteration 2
+
 ### **John:**
 
 **What did you complete this week?**
-* 
+* Completed Iteration 2
+* Worked on UML
 
 **What will you complete by next week?**
-* 
+* Work on Iteration 3
 
 ### **Jessie:**
 
 **What did you complete this week?**
-* 
+* Tested Iteration 1
 
 **What will you complete by next week?**
-* 
+* Test Iteration 2
+* Make fixes to Project Design
 
 # _______________________
