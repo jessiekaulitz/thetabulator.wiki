@@ -40,3 +40,37 @@
 
 # _______________________
 
+**Date:** 08/05/19
+
+### **Natalie:**
+
+**What did you complete this week?**
+* 
+
+**What will you complete by next week?**
+* 
+
+### **Ryan:**
+
+**What did you complete this week?**
+* 
+
+**What will you complete by next week?**
+* 
+### **John:**
+
+**What did you complete this week?**
+* 
+
+**What will you complete by next week?**
+* 
+
+### **Jessie:**
+
+**What did you complete this week?**
+* 
+
+**What will you complete by next week?**
+* 
+
+# _______________________
