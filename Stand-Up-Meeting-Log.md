@@ -4,6 +4,7 @@
 **What did you complete this week?**
 * Created basic version of to do list
 * Worked on UML
+
 **What will you complete by next week?**
 * Begin work on Iteration 2
 
@@ -11,19 +12,27 @@
 **What did you complete this week?**
 * Added parts of vision document onto wiki
 * Added Meeting minutes and meeting agenda onto wiki
+
 **What will you complete by next week?**
+* Testing Iteration 1
+* Updating Test Log
 
 **John:**
 **What did you complete this week?**
 * Worked on UML
 * Built basic version of calendar
+
 **What will you complete by next week?**
+* Work on Iteration 2
 
 **Jessie:**
 **What did you complete this week?**
 * Added parts of vision document to wiki
 * Created project design for calendar and to do list
+
 **What will you complete by next week?**
+* Testing Iteration 1
+* Updating Test Log
 
 # _______________________
 
