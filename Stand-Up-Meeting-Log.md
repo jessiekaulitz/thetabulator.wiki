@@ -79,3 +79,18 @@
 * Make fixes to Project Design
 
 # _______________________
+
+Date: 10/05/19
+
+John: Unit Testing, work on calendar (iteration 3)
+- work on iteration 3
+
+Natalie: Worked on/ finished iteration 3
+- enhance on iteration 3
+
+Ryan: added to wiki
+- testing iterations
+
+Jessie: n/a
+- testing iterations
+- updating trello
