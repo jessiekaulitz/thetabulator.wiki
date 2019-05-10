@@ -80,17 +80,36 @@
 
 # _______________________
 
-Date: 10/05/19
+**Date:** 10/05/19
 
-John: Unit Testing, work on calendar (iteration 3)
+### **John:**
+
+**What did you complete this week?**
+- Unit Testing, work on calendar (iteration 3)
+**What will you complete by next week?**
 - work on iteration 3
 
-Natalie: Worked on/ finished iteration 3
+### **Natalie:**
+
+**What did you complete this week?**
+- Worked on/ finished iteration 3
+
+**What will you complete by next week?**
 - enhance on iteration 3
 
-Ryan: added to wiki
+### **Ryan:** 
+
+**What did you complete this week?**
+- added to wiki
+
+**What will you complete by next week?**
 - testing iterations
 
-Jessie: n/a
+### **Jessie:** 
+
+**What did you complete this week?**
+- n/a
+
+**What will you complete by next week?**
 - testing iterations
 - updating trello
