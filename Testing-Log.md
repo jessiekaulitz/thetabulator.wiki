@@ -90,5 +90,5 @@
   * Finally, when returning to the current week, this Tuesday should again be re-highlighted as it is now today
 
 **Feedback:**
-* xx
+* Once complete, calendar produced expected results as described above
 # ___________________________________________________
