@@ -142,7 +142,9 @@ This page contains a history of meeting agendas for our team meetings
 
 **General Items**
 * Iteration 4
- * Saving data when the application is turned off for the Calendar and To-Do List
+ * Adding recurring events
+ * Edit Calendar events
+ * Edit To-Do List entries (also allow the user to rearrange order)
 * Update Trello Board
 * Stand Up Meetings at the start of the team meeting
 * Working on presentation slides
