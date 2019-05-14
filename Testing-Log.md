@@ -83,11 +83,11 @@
 
 **What is being Tested:** 
 * Calendar Iteration 3: User Story to highlight day of week
-* * When the calendar first loads there should be an indication of what the current day actually is
-* * For example, today is Tuesday the 14th, so the "14" label should change color to indicate this
-* * However, advancing to the next week by clicking the ">" button should not highlight the Tuesday for next week
-* * Similarly, when going back from the current week, last Tuesday's label should not be highlighted
-* * Finally, when returning to the current week, this Tuesday should again be re-highlighted as it is today again
+  * When the calendar first loads there should be an indication of what the current day actually is
+  * For example, today is Tuesday the 14th, so the "14" label should change color to indicate this
+  * However, advancing to the next week by clicking the ">" button should not highlight the Tuesday for next week
+  * Similarly, when going back from the current week, last Tuesday's label should not be highlighted
+  * Finally, when returning to the current week, this Tuesday should again be re-highlighted as it is today again
 
 **Feedback:**
 * xx
