@@ -123,3 +123,26 @@ This page contains a history of meeting agendas for our team meetings
   * Saving data when the application is turned off for the Calendar and To-Do List
 * Update Trello Board
 * Stand Up Meetings at the start of the team meeting
+
+# _____________________________________
+
+**Date:** 05/05/2019
+
+**Time:** 1:30pm - 2:30pm
+
+**Location:** Swinburne University AMDC401
+
+**Information Updates/Reminders**
+* We should be beginning Iteration 4 this week
+* Presentation is in week 12
+
+**Decisions Needed**
+* Review of Iteration 3
+* Discussing any changes that may be
+
+**General Items**
+* Iteration 4
+ * Saving data when the application is turned off for the Calendar and To-Do List
+* Update Trello Board
+* Stand Up Meetings at the start of the team meeting
+* Working on presentation slides
