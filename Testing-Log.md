@@ -91,4 +91,8 @@
 
 **Feedback:**
 * Once complete, the calendar produced the expected results as described above and demonstrated below:
+
+![](https://imgur.com/DyJLUqp.jpg)
+
+![](https://imgur.com/DPPAjfd.jpg)
 # ___________________________________________________
