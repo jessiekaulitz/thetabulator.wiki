@@ -42,13 +42,13 @@
 
 **Tester:** Jessie
 
-**Date:** 00/00/19
+**Date:** 13/05/19
 
 **What is being Tested:** 
 * Calendar Iteration 2
 
 **Feedback:**
-* xx
+* Can select and preview to next week or the week before of the calendar 
 # ___________________________________________________
 
 **Iteration:** 3
