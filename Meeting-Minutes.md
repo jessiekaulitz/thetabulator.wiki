@@ -186,3 +186,35 @@ This page contains a history of the meeting minutes recorded in our team meeting
 
 
 # _____________________________________
+
+**Date:** 15/05/2019
+
+**Time:** 1:55pm - 2:30pm
+
+**Location:** Swinburne University AMDC 401
+
+**Attendees:**
+* Natalie Sholakis
+* John Seymour
+* Jessie Su
+* Ryan Thornton
+
+**Decisions:**
+* Iteration 5 will no longer be developed
+
+**Actions:**
+* Ryan and Jessie will do TDD - Due 22nd
+* Fix Travis - Due 17th
+* Update Product Backlog - Jessie - Due 22nd
+* Add user stories to product backlog
+* Presentation Slides - Due Thursday 23rd 10pm
+  * Introduction of the team (members, roles) - Ryan
+  * Overview of the project (the problem, your vision, your solution, high level architecture/design of your system) - Jessie
+  * The tools and practices that you have used in the project (the emphasis here is on version control, communication, collaboration, unit testing, TDD and CI, but you may want to showcase the other tools and practices you have tried)
+  * The demo of the current version of your system (you should have a demonstrable version at the end of Iteration 1).
+  * Remember, EVIDENCES are important. When discussing the tools and practices, please make sure to present them.
+* Ask Isuru about 10.1 - Who has to submit
+
+**Next Meeting: Wednesday May 22nd 2019, Swinburne University**
+
+# _____________________________________
