@@ -108,7 +108,7 @@
 ### **Jessie:** 
 
 **What did you complete this week?**
-- n/a
+- testing iteration 1
 
 **What will you complete by next week?**
 - testing iterations
