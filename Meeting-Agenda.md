@@ -142,9 +142,9 @@ This page contains a history of meeting agendas for our team meetings
 
 **General Items**
 * Iteration 4
- * Adding recurring events
- * Edit Calendar events
- * Edit To-Do List entries (also allow the user to rearrange order)
+  * Adding recurring events
+  * Edit Calendar events
+  * Edit To-Do List entries (also allow the user to rearrange order)
 * Update Trello Board
 * Stand Up Meetings at the start of the team meeting
 * Working on presentation slides
