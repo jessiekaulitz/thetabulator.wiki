@@ -113,3 +113,8 @@
 **What will you complete by next week?**
 - testing iterations
 - updating trello
+
+Natalie: finsihed I3
+John: Created user story, Worked on I3 (calendar not finished)
+Jessie: Testing I2
+Ryan: Testing I3
