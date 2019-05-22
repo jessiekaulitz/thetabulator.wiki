@@ -67,15 +67,42 @@
 
 **Tester:** Jessie
 
-**Date:** 00/00/19
+**Date:** 21/05/19
 
 **What is being Tested:** 
 * Calendar Iteration 3
 
 **Feedback:**
+* Current date highlighted, enable user for easier visualisation. User can view other weeks, and it is not highlighted on any other day.
+* Adding custom data
+
+# ___________________________________________________
+
+**Iteration:** 4
+
+**Tester:** Ryan
+
+**Date:** 00/00/19
+
+**What is being Tested:** 
+* xx
+
+**Feedback:**
 * xx
 
 ***
+
+**Tester:** Jessie
+
+**Date:** 00/00/19
+
+**What is being Tested:** 
+* Calendar Iteration 4
+
+**Feedback:**
+* xx
+
+# ___________________________________________________
 
 **Tester:** John
 
