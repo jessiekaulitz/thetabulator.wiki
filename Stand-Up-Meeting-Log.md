@@ -86,6 +86,7 @@
 
 **What did you complete this week?**
 - Unit Testing, work on calendar (iteration 3)
+
 **What will you complete by next week?**
 - work on iteration 3
 
@@ -114,7 +115,26 @@
 - testing iterations
 - updating trello
 
-Natalie: finsihed I3
-John: Created user story, Worked on I3 (calendar not finished)
-Jessie: Testing I2
-Ryan: Testing I3
+# _______________________
+
+**Date:** 15/05/19
+
+### **Natalie:**
+
+**What did you complete this week?**
+- Finished Iteration 3
+
+###**John:** 
+
+**What did you complete this week?**
+- Created user story, Worked on I3 (calendar not finished)
+
+###**Jessie:**
+
+**What did you complete this week?** 
+- Testing I2
+
+###**Ryan:**
+
+**What did you complete this week?** 
+- Testing I3
