@@ -218,3 +218,30 @@ This page contains a history of the meeting minutes recorded in our team meeting
 **Next Meeting: Wednesday May 22nd 2019, Swinburne University**
 
 # _____________________________________
+
+**Date:** 22/05/2019
+
+**Time:** 2:05pm - 2:30pm
+
+**Location:** Swinburne University Atrium
+
+**Attendees:**
+* Natalie Sholakis
+* John Seymour
+* Jessie Su
+* Ryan Thornton
+
+**Decisions:**
+* Review of Iteration 4
+
+**Actions:**
+* Ryan will test Iteration 4 To-Do list for any bugs
+* Transition Phase Meeting
+  * Everyone will finish their portions of the presentation
+  * John will work on final touches
+  * Natalie will work on final touches
+  * Jessie will test and manage Trello boards
+  * Ryan will test iterations 
+
+**Next Meeting: Wednesday May 29th 2019, Swinburne University**
+
