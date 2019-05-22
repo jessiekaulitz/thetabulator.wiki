@@ -126,7 +126,7 @@ This page contains a history of meeting agendas for our team meetings
 
 # _____________________________________
 
-**Date:** 05/05/2019
+**Date:** 15/05/2019
 
 **Time:** 1:30pm - 2:30pm
 
@@ -148,3 +148,24 @@ This page contains a history of meeting agendas for our team meetings
 * Update Trello Board
 * Stand Up Meetings at the start of the team meeting
 * Working on presentation slides
+
+# _____________________________________
+
+**Date:** 22/05/2019
+
+**Time:** 2:00pm - 2:30pm
+
+**Location:** Swinburne University Atrium
+
+**Information Updates/Reminders**
+* Presentation is in week 12 (first slot)
+
+**Decisions Needed**
+* Review of Iteration 4
+
+**General Items**
+* Iteration 4
+  * Adding recurring events
+  * Edit Calendar events
+  * Edit To-Do List entries (also allow the user to rearrange order)
+* Aim to get the presentation slides done by thursday night (23/05)
