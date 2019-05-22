@@ -124,17 +124,17 @@
 **What did you complete this week?**
 - Finished Iteration 3
 
-###**John:** 
+### **John:** 
 
 **What did you complete this week?**
 - Created user story, Worked on I3 (calendar not finished)
 
-###**Jessie:**
+### **Jessie:**
 
 **What did you complete this week?** 
 - Testing I2
 
-###**Ryan:**
+### **Ryan:**
 
 **What did you complete this week?** 
 - Testing I3
