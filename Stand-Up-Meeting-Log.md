@@ -138,3 +138,27 @@
 
 **What did you complete this week?** 
 - Testing I3
+
+# _______________________
+
+**Date:** 15/05/19
+
+### **Natalie:**
+
+**What did you complete this week?**
+- Added delete and move tasks functions to to-do list, aesthetics
+
+### **John:**
+
+**What did you complete this week?**
+- Finished adding events function
+
+### **Jessie:**
+
+**What did you complete this week?**
+- Unit testing, User Stories
+
+### **Ryan:**
+
+**What did you complete this week?**
+- Unit Testing, worked on presentation
