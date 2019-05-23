@@ -1,2 +1,2 @@
-UML Class Diagram of the current software solution. Built in Lucidchart:
+UML Class Diagram of the current software solution. Created in Lucidchart:
 ![](https://imgur.com/QAYCSPB.png)
