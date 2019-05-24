@@ -55,13 +55,14 @@
 
 **Tester:** Ryan
 
-**Date:** 00/00/19
+**Date:** 10/05/19
 
 **What is being Tested:** 
-* xx
+* To-Do List
 
 **Feedback:**
-* xx
+* Everything works as accordingly
+  * No bugs discovered
 
 ***
 
@@ -82,13 +83,15 @@
 
 **Tester:** Ryan
 
-**Date:** 00/00/19
+**Date:** 24/05/19
 
 **What is being Tested:** 
-* xx
+* Entire Iteration 4
 
 **Feedback:**
-* xx
+* All seems to work fine
+* Issue with calendar where you cant have an event last longer than 1 hour
+  * Issue will be resolved soon however
 
 ***
 
