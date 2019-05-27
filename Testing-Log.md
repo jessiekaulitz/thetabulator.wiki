@@ -97,13 +97,13 @@
 
 **Tester:** Jessie
 
-**Date:** 00/00/19
+**Date:** 25/05/19
 
 **What is being Tested:** 
 * Calendar Iteration 4
 
 **Feedback:**
-* xx
+* Adding event & editing event is possible, do not have to delete the whole thing to a wrongly typed event
 
 # ___________________________________________________
 
