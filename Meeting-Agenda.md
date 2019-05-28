@@ -169,3 +169,20 @@ This page contains a history of meeting agendas for our team meetings
   * Edit Calendar events
   * Edit To-Do List entries (also allow the user to rearrange order)
 * Aim to get the presentation slides done by thursday night (23/05)
+
+# _____________________________________
+
+**Date:** 29/05/2019
+
+**Time:** 1:30pm - 2:30pm
+
+**Location:** Swinburne University AMDC402
+
+**Information Updates/Reminders**
+* Presentation is in week 12 (first slot)
+
+**Decisions Needed**
+* Run through of presentation and how we will do it
+
+**General Items**
+* Finishing touches on project
